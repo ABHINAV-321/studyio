@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Study Question Counter for Chrome",
+  "description": "Track daily subject-wise practice question progress with quick Insert-key increments.",
+  "version": "1.0.1",
+  "permissions": ["storage"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "Study Question Counter",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "minimum_chrome_version": "114"
+}

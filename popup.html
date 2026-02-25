@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Study Counter</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="hero">
+        <p class="kicker">Daily Question Tracker</p>
+        <h1>Study Counter</h1>
+        <p id="todayDate" class="date"></p>
+      </header>
+
+      <section class="card total-card">
+        <div>
+          <p class="label">Questions Completed</p>
+          <p id="totalCount" class="big-number">0</p>
+        </div>
+        <div>
+          <p class="label">Total Target</p>
+          <p id="totalTarget" class="big-number">0</p>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="section-heading">
+          <h2>Subject Targets</h2>
+          <button id="addSubjectButton" class="secondary-btn" type="button">+ Add</button>
+        </div>
+        <div id="subjectsList" class="subjects"></div>
+      </section>
+
+      <footer class="footer-note">Press <strong>Insert</strong> while practicing to add 1 completed question to the active subject.</footer>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
